@@ -1,0 +1,19 @@
+name: Agent Receipt
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+  actions: read
+
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: marouane-benikkou/agent-receipt@v1
+        with:
+          test-command: npm test
