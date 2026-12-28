@@ -12,3 +12,5 @@ This repository exists for one reason: to test that installing
 ```
 
 Pull requests in this repository are the evidence.
+
+Selftest note: this line exists so a pull request can modify a tracked file.
